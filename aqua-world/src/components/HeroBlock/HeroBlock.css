@@ -1,0 +1,35 @@
+
+.hero {
+    min-height: 500px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(135deg, #c8f4ff, #e8ffff);
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    color: #07547c;
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #287c9c;
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero img {
+    width: 48%;
+    max-width: 550px;
+    border-radius: 30px;
+    object-fit: cover;
+    box-shadow: 0 15px 40px #087fc540;
+}

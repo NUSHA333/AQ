@@ -1,0 +1,28 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(15px);
+}
+
+.header h2 {
+    color: #087fc5;
+    font-size: 27px;
+}
+
+.header nav {
+    display: flex;
+    gap: 30px;
+}
+
+.header a {
+    color: #07547c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.header a:hover {
+    color: #20a879;
+}

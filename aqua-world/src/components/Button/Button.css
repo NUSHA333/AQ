@@ -1,0 +1,21 @@
+.custom-button {
+    padding: 13px 28px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.custom-button:hover {
+    transform: scale(1.05);
+}
+
+.custom-button.blue {
+    background: #087fc5;
+}
+
+.custom-button.green {
+    background: #20a879;
+}
