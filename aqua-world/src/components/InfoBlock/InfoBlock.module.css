@@ -11,19 +11,19 @@
     margin-bottom: 15px;
 }
 
-.info-description {
+.infoDescription {
     color: #47849b;
     font-size: 18px;
     margin-bottom: 45px;
 }
 
-.info-cards {
+.infoCards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
-.info-card {
+.infoCard {
     padding: 35px 25px;
     background: white;
     border-radius: 25px;
@@ -31,29 +31,29 @@
     transition: 0.3s;
 }
 
-.info-card:hover {
+.infoCard:hover {
     transform: translateY(-8px);
 }
 
-.card-icon {
+.cardIcon {
     font-size: 55px;
     margin-bottom: 15px;
 }
 
-.info-card h3 {
+.infoCard h3 {
     color: #087fc5;
     font-size: 23px;
     margin-bottom: 15px;
 }
 
-.info-card p {
+.infoCard p {
     color: #56849a;
     line-height: 1.6;
     margin-bottom: 25px;
 }
 
 @media (max-width: 750px) {
-    .info-cards {
+    .infoCards {
         grid-template-columns: 1fr;
     }
 }

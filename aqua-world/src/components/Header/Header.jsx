@@ -1,13 +1,14 @@
-import './Header.css'
+
+import styles from './Header.module.css'
 
 function Header({ logo, links }) {
     return (
-        <header className="header">
-            <h2>{logo}</h2>
+        <header className={styles.header}>
+            <h2 className={styles.logo}>{logo}</h2>
 
-            <nav>
+            <nav className={styles.nav}>
                 {links.map((link, index) => (
-                    <a href={link.href} key={index}>
+                    <a className={styles.link} href={link.href} key={index}>
                         {link.name}
                     </a>
                 ))}

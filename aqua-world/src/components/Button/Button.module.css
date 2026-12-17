@@ -1,4 +1,4 @@
-.custom-button {
+.button {
     padding: 13px 28px;
     border: none;
     border-radius: 30px;
@@ -8,14 +8,14 @@
     transition: 0.3s;
 }
 
-.custom-button:hover {
+.button:hover {
     transform: scale(1.05);
 }
 
-.custom-button.blue {
+.blue {
     background: #087fc5;
 }
 
-.custom-button.green {
+.green {
     background: #20a879;
 }

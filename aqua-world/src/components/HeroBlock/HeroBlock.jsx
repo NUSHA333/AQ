@@ -1,12 +1,11 @@
-
-import './HeroBlock.css'
+import styles from './HeroBlock.module.css'
 import Button from '../Button/Button'
 import heroImage from '../../assets/hero.jpg'
 
 function HeroBlock({ title, description, buttonText }) {
     return (
-        <section className="hero">
-            <div className="hero-content">
+        <section className={styles.hero}>
+            <div className={styles.heroContent}>
                 <h1>{title}</h1>
                 <p>{description}</p>
                 <Button
@@ -16,7 +15,7 @@ function HeroBlock({ title, description, buttonText }) {
                 />
             </div>
 
-            <img src={heroImage} alt="Подводный мир" />
+            <img className={styles.heroImage} src={heroImage} alt="Подводный мир" />
         </section>
     )
 }

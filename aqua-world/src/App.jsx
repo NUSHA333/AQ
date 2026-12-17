@@ -3,7 +3,7 @@ import Header from './components/Header/Header'
 import HeroBlock from './components/HeroBlock/HeroBlock'
 import InfoBlock from './components/InfoBlock/InfoBlock'
 import Footer from './components/Footer/Footer'
-import './App.css'
+import styles from './App.module.css'
 
 function App() {
     const links = [
@@ -31,7 +31,7 @@ function App() {
     ]
 
     return (
-        <div className="app" id="home">
+        <div className={styles.app} id="home">
             <Header
                 logo="Aqua World"
                 links={links}

@@ -1,9 +1,9 @@
-import './Button.css'
+import styles from './Button.module.css'
 
 function Button({ text, color = 'blue', onClick }) {
     return (
         <button
-            className={`custom-button ${color}`}
+            className={`${styles.button} ${styles[color]}`}
             onClick={onClick}
         >
             {text}
